@@ -1,12 +1,13 @@
-import { useState } from 'react'
-import './App.css'
+
+import React from "react";
+import Hero from "./components/Hero";
 
 function App() {
   return (
-    <>
-     
-    </>
-  )
+    <div className="App">
+      <Hero />
+    </div>
+  );
 }
 
-export default App
+export default App;

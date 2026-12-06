@@ -1,0 +1,18 @@
+html,
+body {
+  background-color: #030303;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  position: relative;
+  min-height: 100vh;
+  background-color: #030303;
+}
+
+.portfolio-layer {
+  position: relative;
+  z-index: 1;
+}
