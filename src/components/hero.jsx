@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import "./Hero.css";
+import "./hero.css";
 
 function clamp01(v) {
   return v < 0 ? 0 : v > 1 ? 1 : v;
