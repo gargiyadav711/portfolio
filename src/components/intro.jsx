@@ -557,7 +557,17 @@ export default function Intro() {
   };
 
   return (
-    <section className="intro-section">
+    <section className="intro-section" id="about">
+      <nav className="intro-navbar">
+        <div className="intro-logo">Gargi.</div>
+        <div className="intro-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
       <div className="intro-glow intro-glow-one" aria-hidden="true" />
       <div className="intro-glow intro-glow-two" aria-hidden="true" />
       <main className="intro-main">
