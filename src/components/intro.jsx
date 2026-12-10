@@ -562,9 +562,11 @@ export default function Intro() {
         <div className="intro-logo">Gargi.</div>
         <div className="intro-links">
           <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
+          <a href="#about-story">About</a>
           <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#exploring">Exploring</a>
           <a href="#contact">Contact</a>
         </div>
       </nav>
@@ -574,16 +576,32 @@ export default function Intro() {
         <GlobeBackdrop baseColor="#e32636" />
 
         <div className="intro-center-content">
+          <span className="intro-eyebrow">PORTFOLIO 2026</span>
           <h1 className="intro-title">
-            <span className="intro-line intro-line-1">HELLO, I&apos;M</span>
-            <span className="intro-line intro-line-2">GARGI YADAV</span>
+            <span className="intro-line intro-line-1">HI, I&apos;M GARGI YADAV.</span>
+            <span className="intro-line intro-line-2">
+              I BUILD DIGITAL EXPERIENCES.
+            </span>
           </h1>
 
-          <p className="intro-bio">
-            Frontend web developer and Computer Science undergraduate crafting
-            expressive, high-performance interfaces with React, Tailwind CSS,
-            and purposeful motion.
+          <p className="intro-tagline">
+            Frontend Developer <span>|</span> AI &amp; Full-Stack Enthusiast{" "}
+            <span>|</span> Creative Problem Solver
           </p>
+
+          <p className="intro-bio">
+            I turn ideas into interactive, meaningful, and visually engaging
+            digital experiences through code and creativity.
+          </p>
+
+          <div className="intro-actions">
+            <a href="#projects" className="intro-btn intro-btn-primary">
+              Explore My Work <span aria-hidden="true">↗</span>
+            </a>
+            <a href="#contact" className="intro-btn intro-btn-secondary">
+              Let&apos;s Connect
+            </a>
+          </div>
         </div>
       </main>
 

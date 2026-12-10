@@ -50,7 +50,7 @@
 .intro-links {
   display: flex;
   align-items: center;
-  gap: 45px;
+  gap: 28px;
 }
 
 .intro-links a {
@@ -159,16 +159,96 @@
 
 .intro-title {
   font-family: "Anton", Impact, sans-serif;
-  font-size: clamp(4rem, 11vw, 9.25rem);
+  font-size: clamp(2.85rem, 7.2vw, 6.25rem);
   text-transform: uppercase;
-  line-height: 0.92;
-  letter-spacing: 0.01em;
+  line-height: 0.96;
+  letter-spacing: 0.015em;
   color: var(--text-offwhite);
   text-shadow: 0 6px 30px rgba(0, 0, 0, 0.65);
   user-select: none;
   -webkit-user-select: none;
-  margin: 0 0 1.75rem;
+  margin: 0 0 1.35rem;
   font-weight: 400;
+}
+
+.intro-eyebrow {
+  display: inline-block;
+  margin-bottom: 0.85rem;
+  padding: 0.3rem 0.95rem;
+  border: 1px solid rgba(227, 38, 54, 0.45);
+  border-radius: 999px;
+  background: rgba(15, 6, 8, 0.72);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #ff4d4d;
+  text-shadow: 0 0 16px rgba(227, 38, 54, 0.45);
+}
+
+.intro-tagline {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e4e4e4;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
+}
+
+.intro-tagline span {
+  color: #e32636;
+  margin: 0 0.4rem;
+}
+
+.intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.75rem;
+  pointer-events: auto;
+}
+
+.intro-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.intro-btn-primary {
+  background: #e32636;
+  color: #ffffff;
+  border: 1px solid #ff4d4d;
+  box-shadow: 0 0 26px rgba(227, 38, 54, 0.45);
+}
+
+.intro-btn-primary:hover {
+  background: #ff2e3f;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(227, 38, 54, 0.65);
+}
+
+.intro-btn-secondary {
+  background: rgba(12, 12, 14, 0.78);
+  color: #f2f2f2;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(8px);
+}
+
+.intro-btn-secondary:hover {
+  border-color: #e32636;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 22px rgba(227, 38, 54, 0.28);
 }
 
 .intro-line {

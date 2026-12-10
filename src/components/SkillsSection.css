@@ -1,0 +1,177 @@
+.skills-section {
+  position: relative;
+  width: 100%;
+  background: #030303;
+  color: #f2f2f2;
+  font-family: "Inter", "Roboto", sans-serif;
+  padding: 6.5rem 5%;
+  overflow: hidden;
+}
+
+.skills-glow {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(227, 38, 54, 0.18), transparent 70%);
+  top: -160px;
+  left: -140px;
+  filter: blur(80px);
+  pointer-events: none;
+}
+
+.skills-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.skills-header {
+  max-width: 720px;
+  margin-bottom: 3.25rem;
+}
+
+.skills-heading {
+  font-family: "Anton", Impact, sans-serif;
+  font-size: clamp(3rem, 6.5vw, 5.4rem);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 0 0 1rem;
+}
+
+.skills-heading span {
+  color: #e32636;
+}
+
+.skills-lead {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #bdbdbd;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.skill-card {
+  position: relative;
+  padding: 2rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  background: linear-gradient(155deg, rgba(16, 16, 18, 0.92), rgba(7, 7, 9, 0.96));
+  opacity: 0;
+  transform: translateY(32px);
+  transition:
+    opacity 0.72s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.72s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+  transition-delay: var(--stagger, 0s);
+}
+
+.skills-section.is-visible .skill-card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.skill-card:hover {
+  border-color: rgba(227, 38, 54, 0.65);
+  box-shadow: 0 18px 46px rgba(227, 38, 54, 0.14);
+}
+
+.skill-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.1rem;
+}
+
+.skill-index {
+  font-family: "Anton", Impact, sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.08em;
+  color: #e32636;
+}
+
+.skill-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skill-card:hover .skill-dot {
+  background: #ff3333;
+  box-shadow: 0 0 14px #ff3333;
+}
+
+.skill-title {
+  margin: 0 0 0.45rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.skill-subtitle {
+  margin: 0 0 1.45rem;
+  font-size: 0.88rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: #9f9f9f;
+}
+
+.skill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.skill-pill {
+  padding: 0.48rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #ededed;
+  transition: border-color 0.22s ease, background-color 0.22s ease, color 0.22s ease;
+}
+
+.skill-card:hover .skill-pill {
+  border-color: rgba(227, 38, 54, 0.35);
+}
+
+.skill-pill:hover {
+  background: #e32636;
+  border-color: #ff4d4d;
+  color: #ffffff;
+}
+
+@media (max-width: 820px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-section {
+    padding: 4.5rem 5%;
+  }
+
+  .skill-card {
+    padding: 1.5rem;
+  }
+}

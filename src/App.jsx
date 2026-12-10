@@ -1,14 +1,28 @@
 import React from "react";
-import Intro from "./components/intro";
 import Hero from "./components/hero";
-import Education from "./components/education";
+import Intro from "./components/intro";
+import AboutSection from "./components/AboutSection";
+import PortfolioBanner from "./components/PortfolioBanner";
+import SkillsSection from "./components/SkillsSection";
+import ProjectsSection from "./components/ProjectsSection";
+import ExperienceSection from "./components/ExperienceSection";
+import ExploringSection from "./components/ExploringSection";
+import ContactSection from "./components/ContactSection";
+import CustomCursor from "./components/CustomCursor";
 
 function App() {
   return (
     <div className="App">
+      <CustomCursor />
       <Hero />
       <Intro />
-      <Education />
+      <AboutSection />
+      <SkillsSection />
+      <PortfolioBanner />
+      <ProjectsSection />
+      <ExperienceSection />
+      <ExploringSection />
+      <ContactSection />
     </div>
   );
 }
