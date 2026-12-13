@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import { useInViewOnce, useScrollProgress } from "../hooks/useReveal";
+import VantaFogBackground from "./VantaFogBackground";
 import "./AboutSection.css";
 
 const HIGHLIGHTS = [
@@ -23,6 +24,7 @@ export default function AboutSection() {
       className={`about-section ${isVisible ? "is-visible" : ""}`}
       id="about-story"
     >
+      <VantaFogBackground />
       <div className="about-grid-bg" aria-hidden="true" />
       <div
         ref={contentRef}
@@ -57,14 +59,6 @@ export default function AboutSection() {
               experimenting, and building projects that solve real-world
               problems.
             </p>
-            <blockquote
-              className="about-quote about-reveal"
-              style={{ "--d": "0.36s" }}
-            >
-              &ldquo;I believe great development is not just about writing code
-              &mdash; it&apos;s about creating experiences that make a
-              difference.&rdquo;
-            </blockquote>
           </div>
 
           <div className="about-highlights about-reveal" style={{ "--d": "0.42s" }}>
@@ -94,14 +88,11 @@ export default function AboutSection() {
           >
             <div className="about-card-top">
               <span>CSE &apos;29</span>
-              <span className="about-status-dot">
-                <i aria-hidden="true" /> OPEN TO BUILD
-              </span>
             </div>
             <div className="about-monogram">GY</div>
             <div className="about-card-meta">
               <p className="about-card-role">
-                Frontend Developer with an interest in AI &amp; Full-Stack
+                Frontend Developer with an interest in Full-Stack
                 Development
               </p>
               <div className="about-card-divider" />
@@ -113,10 +104,6 @@ export default function AboutSection() {
                 <div>
                   <strong>DSA</strong>
                   <span>Java &amp; OOP Core</span>
-                </div>
-                <div>
-                  <strong>UI/UX</strong>
-                  <span>Motion Systems</span>
                 </div>
               </div>
             </div>

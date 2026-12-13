@@ -549,6 +549,22 @@ function GlobeBackdrop({
 
 export default function Intro() {
   const [copied, setCopied] = useState(false);
+  const [navbarSticky, setNavbarSticky] = useState(false);
+  const navbarContainerRef = useRef(null);
+
+  useEffect(() => {
+    const updateNavbarPosition = () => {
+      const container = navbarContainerRef.current;
+      if (container) setNavbarSticky(container.getBoundingClientRect().top <= 0);
+    };
+
+    const frame = window.requestAnimationFrame(updateNavbarPosition);
+    window.addEventListener("scroll", updateNavbarPosition, { passive: true });
+    return () => {
+      window.cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", updateNavbarPosition);
+    };
+  }, []);
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText("gargiyadav711@gmail.com");
@@ -558,25 +574,30 @@ export default function Intro() {
 
   return (
     <section className="intro-section" id="about">
-      <nav className="intro-navbar">
-        <div className="intro-logo">Gargi.</div>
-        <div className="intro-links">
-          <a href="#home">Home</a>
-          <a href="#about-story">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
-          <a href="#exploring">Exploring</a>
-          <a href="#contact">Contact</a>
-        </div>
-      </nav>
-      <div className="intro-glow intro-glow-one" aria-hidden="true" />
-      <div className="intro-glow intro-glow-two" aria-hidden="true" />
+      <div className="intro-navbar-container" ref={navbarContainerRef}>
+        <nav
+          className={`intro-navbar${navbarSticky ? " intro-navbar-sticky" : ""}`}
+        >
+          <div className="intro-logo">Gargi.</div>
+          <div className="intro-links">
+            <a href="#home">Home</a>
+            <a href="#about-story">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#exploring">Exploring</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+      <div className="intro-effects" aria-hidden="true">
+        <div className="intro-glow intro-glow-one" />
+        <div className="intro-glow intro-glow-two" />
+      </div>
       <main className="intro-main">
         <GlobeBackdrop baseColor="#e32636" />
 
         <div className="intro-center-content">
-          <span className="intro-eyebrow">PORTFOLIO 2026</span>
           <h1 className="intro-title">
             <span className="intro-line intro-line-1">HI, I&apos;M GARGI YADAV.</span>
             <span className="intro-line intro-line-2">
@@ -585,8 +606,7 @@ export default function Intro() {
           </h1>
 
           <p className="intro-tagline">
-            Frontend Developer <span>|</span> AI &amp; Full-Stack Enthusiast{" "}
-            <span>|</span> Creative Problem Solver
+            Frontend Developer<span>|</span> Creative Problem Solver
           </p>
 
           <p className="intro-bio">
@@ -596,7 +616,7 @@ export default function Intro() {
 
           <div className="intro-actions">
             <a href="#projects" className="intro-btn intro-btn-primary">
-              Explore My Work <span aria-hidden="true">↗</span>
+              Explore My Work
             </a>
             <a href="#contact" className="intro-btn intro-btn-secondary">
               Let&apos;s Connect

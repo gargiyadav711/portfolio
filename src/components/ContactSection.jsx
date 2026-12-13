@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useInViewOnce } from "../hooks/useReveal";
+import VantaFogBackground from "./VantaFogBackground";
 import "./ContactSection.css";
 
 const EMAIL = "gargiyadav711@gmail.com";
@@ -26,6 +27,7 @@ export default function ContactSection() {
       className={`contact-section ${isVisible ? "is-visible" : ""}`}
       id="contact"
     >
+      <VantaFogBackground />
       <div className="contact-glow" aria-hidden="true" />
       <div className="contact-orb" aria-hidden="true" />
 
@@ -48,7 +50,7 @@ export default function ContactSection() {
             </a>
             <div className="contact-card-actions">
               <a href={`mailto:${EMAIL}`} className="contact-pill-link">
-                Send Email <span aria-hidden="true">↗</span>
+                Send Email
               </a>
               <button
                 type="button"
@@ -69,7 +71,7 @@ export default function ContactSection() {
             <span className="contact-label">GITHUB</span>
             <span className="contact-value">@gargiyadav711</span>
             <span className="contact-cta">
-              Explore Repositories <span aria-hidden="true">↗</span>
+              Explore Repositories
             </span>
           </a>
 
@@ -82,7 +84,7 @@ export default function ContactSection() {
             <span className="contact-label">LINKEDIN</span>
             <span className="contact-value">Gargi Yadav</span>
             <span className="contact-cta">
-              Connect Professionally <span aria-hidden="true">↗</span>
+              Connect Professionally
             </span>
           </a>
         </div>

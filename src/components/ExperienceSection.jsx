@@ -1,16 +1,9 @@
 import { useRef } from "react";
 import { useInViewOnce, useScrollProgress } from "../hooks/useReveal";
+import VantaFogBackground from "./VantaFogBackground";
 import "./ExperienceSection.css";
 
 const EXPERIENCE_ITEMS = [
-  {
-    title: "CampusFlow AI",
-    role: "AI & Biometrics Lead",
-    period: "2025 — PRESENT",
-    focus: "AI · Biometrics · Workflow Automation",
-    description:
-      "Leading the AI detection and biometric verification workflow design, streamlining institutional approvals and automated campus operations.",
-  },
   {
     title: "Hackathons & Product Sprints",
     role: "Frontend & Full-Stack Builder",
@@ -35,14 +28,6 @@ const EXPERIENCE_ITEMS = [
     description:
       "Practicing algorithmic thinking, data structures, and object-oriented system design across coding contests and structured problem sets.",
   },
-  {
-    title: "Certifications & Workshops",
-    role: "Continuous Technical Learning",
-    period: "2025 — 2026",
-    focus: "React · Node.js · MongoDB · AI/ML",
-    description:
-      "Completed hands-on workshops and certifications covering modern frontend architecture, RESTful backend development, and AI fundamentals.",
-  },
 ];
 
 export default function ExperienceSection() {
@@ -60,6 +45,7 @@ export default function ExperienceSection() {
       className={`exp-section ${isVisible ? "is-visible" : ""}`}
       id="experience"
     >
+      <VantaFogBackground />
       <div
         className="exp-red-orb"
         style={{

@@ -1,23 +1,27 @@
 import { useRef, useState } from "react";
 import { useInViewOnce, useScrollProgress } from "../hooks/useReveal";
+import sociaImage from "../Socia.jpeg";
+import smartRecruitImage from "../SmartRecruit.jpeg";
+import deductionImage from "../Deduction.jpeg";
+import aftermathImage from "../AfterMath.jpeg";
+import VantaFogBackground from "./VantaFogBackground";
 import "./ProjectsSection.css";
 
 const PROJECTS = [
   {
-    id: "societyselect",
+    id: "Socia",
     num: "01",
     badge: "Featured Project",
-    title: "SocietySelect",
+    title: "Socia",
     tagline: "Skill-based college society recruitment & mentor discovery",
-    image:
-      "https://images.openai.com/static-rsc-4/wRdtHnPbmaH_8YiqFuKA6eCP4sO-QrSWOdRWyrC9oZAS73q5tEg61RcVnbhPfbpIIzz3D7aTlpYfZhhlLF4qRETzJZiQawr0cGj_vfmcRDQZ-9Tob_tZppXvoOyQaPEmbVbV5ByXyZhI2h3xjNPQseQ5kOHDd4gETEGah-Y-PDkrA0ZGSKzeOAz8zOIHejhs?purpose=fullsize",
+    image: sociaImage,
     summary:
       "A skill-based society recruitment platform that helps mentors discover student potential through projects, assessments, performance insights, and AI-powered recommendations.",
     stack: ["React", "JavaScript", "Node.js", "MongoDB", "ML"],
     overview:
       "Traditional campus society recruitment relies heavily on short interviews and static forms, making it difficult for mentors to objectively evaluate practical skills and project depth across hundreds of applicants.",
     solution:
-      "SocietySelect centralizes student portfolios, structured skill assessments, and performance analytics with AI-assisted candidate matching so mentors can evaluate applicants fairly and efficiently.",
+      "Socia centralizes student portfolios, structured skill assessments, and performance analytics with AI-assisted candidate matching so mentors can evaluate applicants fairly and efficiently.",
     role: "Frontend & Full-Stack Contributor — designed interactive applicant dashboards, assessment workflows, reusable React components, and REST API integrations backed by MongoDB.",
     features: [
       "Skill-based candidate profiles showcasing verified projects and technical domains",
@@ -25,8 +29,8 @@ const PROJECTS = [
       "AI-powered mentor recommendation feed ranking top fits per society track",
       "Responsive review dashboard for shortlisting and interview scheduling",
     ],
-    github: "https://github.com/gargiyadav711",
-    demo: null,
+    github: "https://github.com/anushkamishra0619-collab/Bdtech",
+    demo: "https://bdtech-eta.vercel.app",
   },
   {
     id: "smartrecruit",
@@ -34,8 +38,7 @@ const PROJECTS = [
     badge: "Assessment Platform",
     title: "SmartRecruit",
     tagline: "Streamlined candidate evaluation & monitored online testing",
-    image:
-      "https://images.openai.com/static-rsc-4/rSubvvlzy2yxAp_k4ZbI278oIkG_9OQJSVk8Y8YnbZm1oyzTuNgP3-HggEJVLGEqaW867hY2zHk_Ji_BH1EKbHzbjcFDN_dEIA9idxJXrAETUkAXm1MXEPrY2NGzE1g9er4MV-egU5mPoq062Ffrp75kIMnsHbvb68PAdrlyzhUCjk2wZlJ00Cl0H-5EQtjQ?purpose=fullsize",
+    image: smartRecruitImage,
     summary:
       "An intelligent recruitment and assessment platform designed to streamline candidate evaluation through online assessments and monitoring features.",
     stack: ["React", "JavaScript", "Tailwind CSS", "Backend APIs"],
@@ -50,8 +53,8 @@ const PROJECTS = [
       "Recruiter scorecard view with filterable candidate status and results",
       "Modular Tailwind CSS UI optimized for fast load times across devices",
     ],
-    github: "https://github.com/gargiyadav711",
-    demo: null,
+    github: "https://github.com/gargiyadav711/SmartRecruit",
+    demo: "https://smart-recruit-chi.vercel.app/",
   },
   {
     id: "perfect-alibi",
@@ -59,9 +62,8 @@ const PROJECTS = [
     badge: "Interactive Game",
     title: "The Perfect Alibi",
     tagline: "Noir mystery-solving experience built on logical deduction",
-    image:
-      "https://images.openai.com/static-rsc-4/vlUZz8KO0B66eWRuvU5eRZzCCVHl_AMk0MKfhKjCn751ONUdXgN6W_wqb4JPjQrReaygW5ZwZoawd0GnlD85UYGSvrxLdPgL25T4ATJ34w8mefWBJrhl4cYyHfBeOdHtb1GOE2CbjQzC5sX7p_KPHYipKKgrlMzxajeK7FusfkPsLJ58ytjPsU4773gWbk7l?purpose=fullsize",
-    summary:
+    image: deductionImage,
+     summary:
       "An interactive mystery-solving game where players explore clues, analyze evidence, and solve cases through logical reasoning.",
     stack: ["React", "JavaScript", "Context API", "CSS"],
     overview:
@@ -75,33 +77,43 @@ const PROJECTS = [
       "Branching suspect interrogation timelines with contradiction checks",
       "Atmospheric dark noir styling with responsive micro-interactions",
     ],
-    github: "https://github.com/gargiyadav711",
-    demo: null,
+    github: "https://github.com/gargiyadav711/Logic-Game",
+    demo: "https://logic-game-pied.vercel.app/",
   },
   {
-    id: "campusflow-ai",
+    id: "aftermath",
     num: "04",
-    badge: "AI & Automation",
-    title: "CampusFlow AI",
-    tagline: "Intelligent campus workflow & biometric approval system",
-    image:
-      "https://images.openai.com/static-rsc-4/05v06Du9xq_pwxTqThx19FWdZCf_HkwHn5OFLw_BFbDuW3BCvm_PuIegbBq6dj1YjgpPn4PKdgbJjKZI5z7dKdJBRc32BcYn9jmDqE3ixIZIua5rkqCCrE-9F9fZVPE8Qx9SZHFCc7Rl535K37xvEab8rRdjm3r_YeXoVsO9HM-NkjJIyix-Garv8h_Ng74U?purpose=fullsize",
+    badge: "AI Security Platform",
+    title: "AFTERMATH",
+    tagline: "AI-powered security testing & agent behavior verification",
+    image: aftermathImage,
     summary:
-      "An AI-powered campus automation concept focused on streamlining institutional workflows through intelligent detection, decision-making, and automated approvals.",
-    stack: ["AI", "Biometrics", "Automation", "Web Development"],
-    overview:
-      "Campus administrative processes—from attendance verification to leave and event approvals—often suffer from manual bottlenecks and paperwork delays.",
-    solution:
-      "CampusFlow AI pairs biometric verification and intelligent rule/anomaly detection with a web-based approval pipeline to automate routine institutional workflows.",
-    role: "AI & Biometrics Lead — led the intelligent detection & biometric verification workflow design, approval automation logic, and web dashboard integration.",
-    features: [
-      "Biometric identity verification pipeline for secure campus checkpoints",
-      "AI-assisted request routing and anomaly detection before approval",
-      "Automated multi-tier institutional approval tracking dashboard",
-      "Real-time status visibility for students, faculty, and administrators",
+      "An AI security testing platform designed to verify whether AI agents follow security policies and authorization rules after changes to code, prompts, tools, or system configurations.",
+    stack: [
+      "React.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "LLM APIs",
+      "ArmorIQ SDK",
+      "MCP"
     ],
-    github: "https://github.com/gargiyadav711",
-    demo: null,
+    overview:
+      "AI agents can behave unpredictably when their prompts, tools, code, or policies change. Traditional testing often fails to identify authorization violations, unauthorized data modifications, and security regressions in agent workflows.",
+    solution:
+      "AFTERMATH provides an AI security testing environment that executes attack scenarios, verifies agent authorization decisions, tracks security evidence, and detects behavioral regressions through repeatable testing.",
+    role:
+      "AI Security Platform Developer — contributed to the platform's interactive frontend, security testing workflows, scenario visualization, and integration of AI-powered agent verification capabilities.",
+    features: [
+      "Scenario & Attack Runner for testing AI agent security boundaries",
+      "Evidence Timeline for tracking agent decisions and security events",
+      "Regression Testing Lab for validating security after code, prompt, or tool changes",
+      "Consequence Graph for visualizing the impact of agent actions and security violations"
+    ],
+    github: "https://github.com/Anjalijha1/AFTERMATH",
+    demo: "https://aftermath-dashboard-cosmic.onrender.com",
   },
 ];
 
@@ -146,6 +158,7 @@ export default function ProjectsSection() {
       className={`projects-map-section ${isVisible ? "is-visible" : ""}`}
       id="projects"
     >
+      <VantaFogBackground />
       <div className="pm-container" ref={stageRef}>
         <div className="pm-top-bar">
           <div>
@@ -159,7 +172,6 @@ export default function ProjectsSection() {
           <span className="pm-hint">CLICK A CARD TO INSPECT</span>
         </div>
 
-        {/* Portfolio Map signature layout from reference video (00:01-00:02 & 00:09-00:10) */}
         <div className="pm-stage">
           <div className="pm-cards-strip" role="tablist" aria-label="Featured Projects">
             {PROJECTS.map((project, idx) => {
@@ -177,7 +189,6 @@ export default function ProjectsSection() {
                   <div className="pm-thumb-wrap">
                     <ProjectThumb project={project} />
                     <div className="pm-thumb-overlay" />
-                    <span className="pm-card-badge">{project.badge}</span>
                   </div>
 
                   <div className="pm-card-index" aria-hidden="true">
@@ -205,12 +216,10 @@ export default function ProjectsSection() {
             />
             <div className="pm-title-lockup">
               <span className="pm-vertical-word">PORTFOLIO</span>
-              <span className="pm-horizontal-word">MAP</span>
+              <span className="pm-horizontal-word"> MAP</span>
             </div>
           </aside>
         </div>
-
-        {/* Interactive Case Study Drawer */}
         <article
           key={activeProject.id}
           className="pm-detail-panel"

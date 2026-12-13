@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import { useScrollProgress } from "../hooks/useReveal";
+import VantaFogBackground from "./VantaFogBackground";
 import "./PortfolioBanner.css";
 
 export default function PortfolioBanner() {
@@ -16,6 +17,7 @@ export default function PortfolioBanner() {
       className="kinetic-banner"
       aria-label="Creative Frontend Portfolio Kinetic Divider"
     >
+      <VantaFogBackground />
       <div className="kinetic-streaks" aria-hidden="true" />
       <div className="kinetic-glow" aria-hidden="true" />
 

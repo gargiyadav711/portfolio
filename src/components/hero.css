@@ -224,6 +224,10 @@ html {
 
 /* RESPONSIVE */
 @media (max-width: 768px) {
+  .hero-vanta-bg {
+    display: none;
+  }
+
   .name-container {
     height: 230px;
   }

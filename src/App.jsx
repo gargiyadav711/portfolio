@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import Hero from "./components/hero";
 import Intro from "./components/intro";
 import AboutSection from "./components/AboutSection";
@@ -8,12 +8,14 @@ import ProjectsSection from "./components/ProjectsSection";
 import ExperienceSection from "./components/ExperienceSection";
 import ExploringSection from "./components/ExploringSection";
 import ContactSection from "./components/ContactSection";
-import CustomCursor from "./components/CustomCursor";
+import LoadingScreen from "./components/LoadingScreen";
 
 function App() {
+  const [isLoading, setIsLoading] = useState(true);
+
   return (
     <div className="App">
-      <CustomCursor />
+      {isLoading && <LoadingScreen onComplete={() => setIsLoading(false)} />}
       <Hero />
       <Intro />
       <AboutSection />

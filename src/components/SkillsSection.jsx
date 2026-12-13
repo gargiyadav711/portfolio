@@ -1,4 +1,5 @@
 import { useInViewOnce } from "../hooks/useReveal";
+import VantaFogBackground from "./VantaFogBackground";
 import "./SkillsSection.css";
 
 const SKILL_GROUPS = [
@@ -43,6 +44,7 @@ export default function SkillsSection() {
       className={`skills-section ${isVisible ? "is-visible" : ""}`}
       id="skills"
     >
+      <VantaFogBackground />
       <div className="skills-glow" aria-hidden="true" />
       <div className="skills-container">
         <header className="skills-header">

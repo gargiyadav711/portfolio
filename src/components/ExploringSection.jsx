@@ -1,4 +1,5 @@
 import { useInViewOnce } from "../hooks/useReveal";
+import VantaFogBackground from "./VantaFogBackground";
 import "./ExploringSection.css";
 
 const EXPLORING_TOPICS = [
@@ -16,18 +17,12 @@ const EXPLORING_TOPICS = [
   },
   {
     num: "03",
-    title: "Exploring Artificial Intelligence and Machine Learning.",
-    detail:
-      "Understanding intelligent recommendation systems, automation pipelines, and practical AI integration in web products.",
-  },
-  {
-    num: "04",
     title: "Understanding full-stack development.",
     detail:
       "Connecting React frontends with Node.js, Express.js, MongoDB, and clean RESTful backend APIs.",
   },
   {
-    num: "05",
+    num: "04",
     title: "Experimenting with creative UI designs and web animations.",
     detail:
       "Crafting expressive typography, canvas/WebGL interactions, and purposeful motion choreography.",
@@ -43,6 +38,7 @@ export default function ExploringSection() {
       className={`exploring-section ${isVisible ? "is-visible" : ""}`}
       id="exploring"
     >
+      <VantaFogBackground />
       <div className="exploring-container">
         <div className="exploring-left">
           <span className="section-kicker">05 / CURRENTLY EXPLORING</span>
