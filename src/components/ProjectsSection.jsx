@@ -12,22 +12,18 @@ const PROJECTS = [
     id: "Socia",
     num: "01",
     badge: "Featured Project",
+    roleTag: "Frontend & Full-Stack",
     title: "Socia",
-    tagline: "Skill-based college society recruitment & mentor discovery",
+    tagline: "Skill-based college society recruitment & AI mentor discovery",
     image: sociaImage,
-    summary:
-      "A skill-based society recruitment platform that helps mentors discover student potential through projects, assessments, performance insights, and AI-powered recommendations.",
+    previewHost: "bdtech-eta.vercel.app",
     stack: ["React", "JavaScript", "Node.js", "MongoDB", "ML"],
-    overview:
-      "Traditional campus society recruitment relies heavily on short interviews and static forms, making it difficult for mentors to objectively evaluate practical skills and project depth across hundreds of applicants.",
-    solution:
-      "Socia centralizes student portfolios, structured skill assessments, and performance analytics with AI-assisted candidate matching so mentors can evaluate applicants fairly and efficiently.",
-    role: "Frontend & Full-Stack Contributor — designed interactive applicant dashboards, assessment workflows, reusable React components, and REST API integrations backed by MongoDB.",
-    features: [
-      "Skill-based candidate profiles showcasing verified projects and technical domains",
-      "Structured online assessments with automated scoring and performance breakdowns",
-      "AI-powered mentor recommendation feed ranking top fits per society track",
-      "Responsive review dashboard for shortlisting and interview scheduling",
+    flow: ["Skill Profiles", "Live Assessments", "AI Mentor Match"],
+    highlights: [
+      { tag: "PORTFOLIO", title: "Verified Builds", note: "Projects over static resumes" },
+      { tag: "ASSESS", title: "Auto-Scored Tests", note: "Domain skill breakdowns" },
+      { tag: "AI RANK", title: "Smart Matching", note: "Top fits per society track" },
+      { tag: "REVIEW", title: "Mentor Dashboard", note: "Fast shortlist & interviews" },
     ],
     github: "https://github.com/anushkamishra0619-collab/Bdtech",
     demo: "https://bdtech-eta.vercel.app",
@@ -36,22 +32,18 @@ const PROJECTS = [
     id: "smartrecruit",
     num: "02",
     badge: "Assessment Platform",
+    roleTag: "Frontend Developer",
     title: "SmartRecruit",
-    tagline: "Streamlined candidate evaluation & monitored online testing",
+    tagline: "Monitored online candidate assessments & instant scorecards",
     image: smartRecruitImage,
-    summary:
-      "An intelligent recruitment and assessment platform designed to streamline candidate evaluation through online assessments and monitoring features.",
+    previewHost: "smart-recruit-chi.vercel.app",
     stack: ["React", "JavaScript", "Tailwind CSS", "Backend APIs"],
-    overview:
-      "Hiring teams and screening coordinators face friction juggling disconnected test tools, manual proctoring checks, and fragmented candidate scorecards.",
-    solution:
-      "SmartRecruit brings test delivery, live session monitoring signals, and structured evaluation metrics into one clean, low-latency web experience.",
-    role: "Frontend Developer — built the responsive test-taking interface, candidate pipeline views, timer/state guards, and backend API data bindings.",
-    features: [
-      "Distraction-free online assessment workspace with live timer and section navigation",
-      "Integrated session monitoring indicators and integrity event logging",
-      "Recruiter scorecard view with filterable candidate status and results",
-      "Modular Tailwind CSS UI optimized for fast load times across devices",
+    flow: ["Timed Workspace", "Live Integrity Signals", "Recruiter Scorecard"],
+    highlights: [
+      { tag: "EXAM UI", title: "Focus Test Mode", note: "Live timer & section nav" },
+      { tag: "PROCTOR", title: "Session Signals", note: "Real-time integrity logs" },
+      { tag: "PIPELINE", title: "Scorecard View", note: "Filterable candidate status" },
+      { tag: "SPEED", title: "Low-Latency UI", note: "Modular responsive layout" },
     ],
     github: "https://github.com/gargiyadav711/SmartRecruit",
     demo: "https://smart-recruit-chi.vercel.app/",
@@ -60,22 +52,18 @@ const PROJECTS = [
     id: "perfect-alibi",
     num: "03",
     badge: "Interactive Game",
+    roleTag: "Creator & Frontend",
     title: "The Perfect Alibi",
-    tagline: "Noir mystery-solving experience built on logical deduction",
+    tagline: "Noir detective mystery solved through clues & logic",
     image: deductionImage,
-     summary:
-      "An interactive mystery-solving game where players explore clues, analyze evidence, and solve cases through logical reasoning.",
+    previewHost: "logic-game-pied.vercel.app",
     stack: ["React", "JavaScript", "Context API", "CSS"],
-    overview:
-      "Wanted to craft an engaging browser-native narrative game that rewards critical thinking and feels tactile rather than a plain quiz.",
-    solution:
-      "Designed an atmospheric detective desk interface powered by React Context API to track discovered clues, suspect alibis, contradictions, and case progression.",
-    role: "Creator & Frontend Developer — architected the game state engine, interactive evidence board UI, branching clue logic, and custom CSS transitions.",
-    features: [
-      "Interactive clue inspection and evidence cross-referencing board",
-      "Persistent case state and deduction tracking via React Context API",
-      "Branching suspect interrogation timelines with contradiction checks",
-      "Atmospheric dark noir styling with responsive micro-interactions",
+    flow: ["Inspect Clues", "Cross-Check Alibis", "Crack the Case"],
+    highlights: [
+      { tag: "BOARD", title: "Evidence Desk", note: "Interactive clue inspection" },
+      { tag: "STATE", title: "Context Engine", note: "Persistent deduction graph" },
+      { tag: "LOGIC", title: "Alibi Checks", note: "Branching contradiction paths" },
+      { tag: "NOIR UI", title: "Tactile Feel", note: "Atmospheric dark transitions" },
     ],
     github: "https://github.com/gargiyadav711/Logic-Game",
     demo: "https://logic-game-pied.vercel.app/",
@@ -84,11 +72,11 @@ const PROJECTS = [
     id: "aftermath",
     num: "04",
     badge: "AI Security Platform",
+    roleTag: "AI Security Frontend",
     title: "AFTERMATH",
-    tagline: "AI-powered security testing & agent behavior verification",
+    tagline: "Automated red-team & policy regression testing for AI agents",
     image: aftermathImage,
-    summary:
-      "An AI security testing platform designed to verify whether AI agents follow security policies and authorization rules after changes to code, prompts, tools, or system configurations.",
+    previewHost: "aftermath-dashboard-cosmic.onrender.com",
     stack: [
       "React.js",
       "TypeScript",
@@ -98,19 +86,14 @@ const PROJECTS = [
       "SQLite",
       "LLM APIs",
       "ArmorIQ SDK",
-      "MCP"
+      "MCP",
     ],
-    overview:
-      "AI agents can behave unpredictably when their prompts, tools, code, or policies change. Traditional testing often fails to identify authorization violations, unauthorized data modifications, and security regressions in agent workflows.",
-    solution:
-      "AFTERMATH provides an AI security testing environment that executes attack scenarios, verifies agent authorization decisions, tracks security evidence, and detects behavioral regressions through repeatable testing.",
-    role:
-      "AI Security Platform Developer — contributed to the platform's interactive frontend, security testing workflows, scenario visualization, and integration of AI-powered agent verification capabilities.",
-    features: [
-      "Scenario & Attack Runner for testing AI agent security boundaries",
-      "Evidence Timeline for tracking agent decisions and security events",
-      "Regression Testing Lab for validating security after code, prompt, or tool changes",
-      "Consequence Graph for visualizing the impact of agent actions and security violations"
+    flow: ["Run Attack Scenarios", "Verify Auth Policy", "Trace Consequence Graph"],
+    highlights: [
+      { tag: "RUNNER", title: "Attack Scenarios", note: "Probe agent policy limits" },
+      { tag: "TIMELINE", title: "Evidence Trail", note: "Audit every tool & decision" },
+      { tag: "REGRESS", title: "Regression Lab", note: "Catch prompt/code drift" },
+      { tag: "GRAPH", title: "Impact Map", note: "Visual consequence paths" },
     ],
     github: "https://github.com/Anjalijha1/AFTERMATH",
     demo: "https://aftermath-dashboard-cosmic.onrender.com",
@@ -149,7 +132,7 @@ export default function ProjectsSection() {
   const activeProject =
     PROJECTS.find((p) => p.id === activeId) || PROJECTS[0];
 
-  // Orb & vertical title subtle scroll glide mirroring reference video 00:01-00:02 & 00:09-00:10
+  // Orb & vertical title subtle scroll glide
   const orbParallax = ((0.5 - progress) * 46).toFixed(1);
 
   return (
@@ -164,16 +147,18 @@ export default function ProjectsSection() {
           <div>
             <span className="section-kicker">03 / FEATURED PROJECTS</span>
             <p className="pm-intro-copy">
-              Selected builds exploring product architecture, interactive UI,
-              and AI-driven workflows. Select any card to inspect the full case
-              study.
+              Visual previews, core flow, and key highlights at a glance.
             </p>
           </div>
-          <span className="pm-hint">CLICK A CARD TO INSPECT</span>
+          <span className="pm-hint">SELECT A PROJECT TO PREVIEW</span>
         </div>
 
         <div className="pm-stage">
-          <div className="pm-cards-strip" role="tablist" aria-label="Featured Projects">
+          <div
+            className="pm-cards-strip"
+            role="tablist"
+            aria-label="Featured Projects"
+          >
             {PROJECTS.map((project, idx) => {
               const isSelected = project.id === activeProject.id;
               return (
@@ -189,6 +174,7 @@ export default function ProjectsSection() {
                   <div className="pm-thumb-wrap">
                     <ProjectThumb project={project} />
                     <div className="pm-thumb-overlay" />
+                    <span className="pm-card-badge">{project.badge}</span>
                   </div>
 
                   <div className="pm-card-index" aria-hidden="true">
@@ -220,80 +206,134 @@ export default function ProjectsSection() {
             </div>
           </aside>
         </div>
+
+        {/* Visual-First Project Showcase */}
         <article
           key={activeProject.id}
           className="pm-detail-panel"
           role="tabpanel"
-          aria-label={`${activeProject.title} details`}
+          aria-label={`${activeProject.title} visual showcase`}
         >
-          <div className="pm-detail-head">
-            <div>
-              <div className="pm-detail-meta">
-                <span className="pm-detail-num">{activeProject.num}</span>
-                <span className="pm-detail-badge">{activeProject.badge}</span>
+          <div className="pm-showcase-grid">
+            {/* Left: Visual Browser Frame + 3-Step Flow */}
+            <div className="pm-visual-col">
+              <div className="pm-browser-frame">
+                <div className="pm-browser-top">
+                  <div className="pm-browser-dots" aria-hidden="true">
+                    <span />
+                    <span />
+                    <span />
+                  </div>
+                  <span className="pm-browser-url">
+                    {activeProject.previewHost}
+                  </span>
+                  {activeProject.demo && (
+                    <a
+                      href={activeProject.demo}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="pm-browser-open"
+                      aria-label={`Open ${activeProject.title} live demo`}
+                    >
+                      ↗
+                    </a>
+                  )}
+                </div>
+
+                <div className="pm-browser-screen">
+                  <ProjectThumb project={activeProject} />
+                  <div className="pm-browser-vignette" />
+                  {activeProject.demo && (
+                    <a
+                      href={activeProject.demo}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="pm-screen-cta"
+                    >
+                      Launch Live Preview <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                </div>
               </div>
-              <h3 className="pm-detail-title">{activeProject.title}</h3>
-              <p className="pm-detail-summary">{activeProject.summary}</p>
+
+              {/* At-a-glance 3-step visual flow */}
+              <div className="pm-flow-strip" aria-label="Product flow">
+                {activeProject.flow.map((step, i) => (
+                  <div
+                    key={step}
+                    className="pm-flow-step"
+                    style={{ "--flow-delay": `${i * 0.08}s` }}
+                  >
+                    <span className="pm-flow-num">0{i + 1}</span>
+                    <span className="pm-flow-label">{step}</span>
+                  </div>
+                ))}
+              </div>
             </div>
 
-            <div className="pm-detail-links">
-              <a
-                href={activeProject.github}
-                target="_blank"
-                rel="noreferrer"
-                className="pm-link-btn pm-link-github"
-              >
-                GitHub Repository <span aria-hidden="true">↗</span>
-              </a>
-              {activeProject.demo ? (
+            {/* Right: Crisp Title + Visual Highlights + Animated Stack */}
+            <div className="pm-info-col">
+              <div className="pm-detail-head">
+                <div className="pm-detail-meta">
+                  <span className="pm-detail-num">{activeProject.num}</span>
+                  <span className="pm-detail-badge">{activeProject.badge}</span>
+                  <span className="pm-detail-role">{activeProject.roleTag}</span>
+                </div>
+
+                <h3 className="pm-detail-title">{activeProject.title}</h3>
+                <p className="pm-detail-summary">{activeProject.tagline}</p>
+              </div>
+
+              <div className="pm-highlights-grid">
+                {activeProject.highlights.map((item, idx) => (
+                  <div
+                    key={item.title}
+                    className="pm-highlight-card"
+                    style={{ "--hl-delay": `${idx * 0.06}s` }}
+                  >
+                    <span className="pm-highlight-tag">{item.tag}</span>
+                    <h4 className="pm-highlight-title">{item.title}</h4>
+                    <p className="pm-highlight-note">{item.note}</p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="pm-detail-tech">
+                <span>Tech Stack</span>
+                <div className="pm-tech-row">
+                  {activeProject.stack.map((tech, idx) => (
+                    <span
+                      key={tech}
+                      className="pm-tech-chip"
+                      style={{ "--chip-delay": `${idx * 0.045}s` }}
+                    >
+                      <span className="pm-tech-pulse" aria-hidden="true" />
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="pm-detail-links">
+                {activeProject.demo && (
+                  <a
+                    href={activeProject.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="pm-link-btn pm-link-github"
+                  >
+                    Live Demo <span aria-hidden="true">↗</span>
+                  </a>
+                )}
                 <a
-                  href={activeProject.demo}
+                  href={activeProject.github}
                   target="_blank"
                   rel="noreferrer"
                   className="pm-link-btn pm-link-demo"
                 >
-                  Live Demo <span aria-hidden="true">↗</span>
+                  GitHub Code <span aria-hidden="true">↗</span>
                 </a>
-              ) : (
-                <span className="pm-demo-note">Live Demo: Preview on Request</span>
-              )}
-            </div>
-          </div>
-
-          <div className="pm-detail-grid">
-            <div className="pm-detail-block">
-              <h4>Problem &amp; Overview</h4>
-              <p>{activeProject.overview}</p>
-            </div>
-
-            <div className="pm-detail-block">
-              <h4>Solution</h4>
-              <p>{activeProject.solution}</p>
-            </div>
-
-            <div className="pm-detail-block">
-              <h4>Role &amp; Contributions</h4>
-              <p>{activeProject.role}</p>
-            </div>
-
-            <div className="pm-detail-block">
-              <h4>Key Features</h4>
-              <ul className="pm-features-list">
-                {activeProject.features.map((feat) => (
-                  <li key={feat}>{feat}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          <div className="pm-detail-tech">
-            <span>Technologies Used</span>
-            <div className="pm-tech-row">
-              {activeProject.stack.map((tech) => (
-                <span key={tech} className="pm-tech-chip">
-                  {tech}
-                </span>
-              ))}
+              </div>
             </div>
           </div>
         </article>
