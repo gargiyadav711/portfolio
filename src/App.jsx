@@ -9,6 +9,7 @@ import ExperienceSection from "./components/ExperienceSection";
 import ExploringSection from "./components/ExploringSection";
 import ContactSection from "./components/ContactSection";
 import LoadingScreen from "./components/LoadingScreen";
+import PageRoad from "./components/PageRoad";
 
 function App() {
   const [isLoading, setIsLoading] = useState(true);
@@ -18,6 +19,7 @@ function App() {
       {isLoading && <LoadingScreen onComplete={() => setIsLoading(false)} />}
       <Hero />
       <Intro />
+      <PageRoad />
       <AboutSection />
       <SkillsSection />
       <PortfolioBanner />
