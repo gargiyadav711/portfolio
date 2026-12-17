@@ -90,7 +90,11 @@
 
 @media (max-width: 600px) {
   .kinetic-banner {
-    padding: 3rem 0;
+    padding: 2.5rem 0;
+  }
+
+  .kinetic-track {
+    gap: 1.2rem;
   }
 
   .kinetic-track-ghost {

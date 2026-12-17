@@ -550,6 +550,7 @@ function GlobeBackdrop({
 export default function Intro() {
   const [copied, setCopied] = useState(false);
   const [navbarSticky, setNavbarSticky] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const navbarContainerRef = useRef(null);
 
   useEffect(() => {
@@ -576,7 +577,7 @@ export default function Intro() {
     <section className="intro-section" id="about">
       <div className="intro-navbar-container" ref={navbarContainerRef}>
         <nav
-          className={`intro-navbar${navbarSticky ? " intro-navbar-sticky" : ""}`}
+          className={`intro-navbar${navbarSticky ? " intro-navbar-sticky" : ""}${mobileMenuOpen ? " is-menu-open" : ""}`}
         >
           <div className="intro-logo">Gargi.</div>
           <div className="intro-links">
@@ -588,6 +589,27 @@ export default function Intro() {
             <a href="#exploring">Exploring</a>
             <a href="#contact">Contact</a>
           </div>
+          <button
+            type="button"
+            className={`intro-menu-btn${mobileMenuOpen ? " is-open" : ""}`}
+            aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={mobileMenuOpen}
+            onClick={() => setMobileMenuOpen((prev) => !prev)}
+          >
+            <span />
+            <span />
+          </button>
+          {mobileMenuOpen && (
+            <div className="intro-mobile-drawer" role="dialog" aria-label="Mobile navigation">
+              <a href="#home" onClick={() => setMobileMenuOpen(false)}>Home</a>
+              <a href="#about-story" onClick={() => setMobileMenuOpen(false)}>About</a>
+              <a href="#skills" onClick={() => setMobileMenuOpen(false)}>Skills</a>
+              <a href="#projects" onClick={() => setMobileMenuOpen(false)}>Projects</a>
+              <a href="#experience" onClick={() => setMobileMenuOpen(false)}>Experience</a>
+              <a href="#exploring" onClick={() => setMobileMenuOpen(false)}>Exploring</a>
+              <a href="#contact" onClick={() => setMobileMenuOpen(false)}>Contact</a>
+            </div>
+          )}
         </nav>
       </div>
       <div className="intro-effects" aria-hidden="true">

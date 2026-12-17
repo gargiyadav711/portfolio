@@ -38,7 +38,7 @@
 
 .exp-heading {
   font-family: "Anton", Impact, sans-serif;
-  font-size: clamp(3rem, 6.8vw, 5.8rem);
+  font-size: clamp(2.15rem, 6.8vw, 5.8rem);
   font-weight: 400;
   line-height: 0.93;
   letter-spacing: 0.02em;
@@ -168,5 +168,13 @@
 @media (max-width: 600px) {
   .exp-section {
     padding: 4.5rem 5%;
+  }
+
+  .exp-header {
+    margin-bottom: 2rem;
+  }
+
+  .exp-row {
+    padding: 1.25rem 0.75rem;
   }
 }
